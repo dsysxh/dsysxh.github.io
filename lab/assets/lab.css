@@ -198,6 +198,37 @@ a:hover { text-decoration: underline; }
   letter-spacing: .04em;
 }
 
+/* ---------- student roster ---------- */
+.group-label {
+  margin: 0 0 12px;
+  font-size: 14px;
+  color: var(--muted);
+  letter-spacing: .02em;
+}
+.stu-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px 24px; }
+.stu { display: flex; align-items: center; gap: 10px; font-size: 15px; color: var(--text); }
+.stu .avatar {
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  font-size: 14px;
+  border-radius: 50%;
+  background: var(--accent-tint);
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+.stu > span:nth-child(2) { flex: 0 0 3.6em; }
+.stu .tag {
+  font-size: 12px;
+  color: var(--muted);
+  border: 1px solid var(--rule);
+  padding: 0 5px;
+  line-height: 1.6;
+}
+
 /* ---------- people ---------- */
 .people-grid {
   display: grid;
@@ -303,5 +334,6 @@ a:hover { text-decoration: underline; }
   .pi-card { grid-template-columns: 1fr; }
   .news-list li { flex-direction: column; gap: 2px; }
   .people-grid { grid-template-columns: repeat(2, 1fr); }
+  .stu-grid { grid-template-columns: repeat(2, 1fr); }
   .site-footer { padding: 16px 20px 24px; }
 }
