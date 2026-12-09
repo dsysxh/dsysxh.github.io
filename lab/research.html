@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>研究方向 | 算礼实验室</title>
+<link rel="stylesheet" href="assets/lab.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-cn">算礼实验室</span>
+      <span class="brand-en">Suanli Lab · ICT CAS</span>
+    </a>
+    <nav class="site-nav">
+      <a href="index.html">首页</a>
+      <a href="research.html" class="current">研究方向</a>
+      <a href="people.html">成员</a>
+      <a href="publications.html">论文</a>
+      <a href="news.html">动态</a>
+      <a href="people.html#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="page-title">
+    <h1>研究方向</h1>
+    <p>三条主线共用一套系统抽象：任务如何表达、算力如何调度、运行时如何跨设备连续执行。</p>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="section">
+    <div class="prose">
+
+      <h3>一、高通量算力网</h3>
+      <p>算力网的目标是把地理上分散、管理上异构的算力资源组织成可统一申请与调度的整体。研究组关注的问题集中在三个方面：资源状态的统一表达，长作业跨集群迁移时的状态一致性，以及作业排队与调度决策的时效性。围绕这些问题形成了 RSEP 分布式调度模型，并在 CENI 上开展了多节点试验。</p>
+      <p>代表工作：<a href="publications.html">KPred（ICDE 2027）</a> 用复杂负载预测驱动云服务的自适应伸缩；<a href="publications.html">信息高铁的低熵高通量性质验证（计算机学报 2023）</a> 从性质层面讨论高通量系统的可验证条件。</p>
+
+      <h3>二、端云协同运行时</h3>
+      <p>物端设备算力有限、网络不稳定，应用却需要连续运行。研究组以任务闭包为单位表达可迁移的计算，由运行时负责闭包的装载、迁移与生命周期管理，使同一应用在物端、边缘与云之间按资源状况改变执行位置。T-REST 架构方法提供了设备能力开放与组合的接口规范，TIDE 框架是上述模型的工程实现。</p>
+      <p>代表工作：<a href="publications.html">Tide（IPDPS 2025）</a> 给出物-边-云计算连续体上的运行时管理框架；<a href="publications.html">网程系统（计算机研究与发展 2025）</a> 支持端边云多运行时的协同应用。</p>
+
+      <h3>三、边缘智能系统</h3>
+      <p>大模型推理正在向边缘 GPU 迁移，显存容量与带宽成为主要瓶颈。研究组从计算图编译与显存管理两个角度入手：一方面通过图结构重写降低算子间的冗余搬运，另一方面按注意力头的实际贡献决定 KV 缓存的保留与淘汰，使长上下文推理在受限显存下仍能维持吞吐。</p>
+      <p>代表工作：<a href="publications.html">HARP（IEEE TMC 2026）</a> 按头分类管理分页 KV 缓存；<a href="publications.html">Gensor / E2Gensor（IPDPS 2025、IEEE TMC 2026）</a> 以图结构方法完成面向端侧深度学习的张量编译。</p>
+
+      <h3>系统与平台</h3>
+      <ul>
+        <li>TIDE：端边云协同的分布式计算框架，支撑任务闭包的装载、迁移与调度。</li>
+        <li>CENI 试验环境：在网络通信与信息领域国家重大科技基础设施上完成多节点验证。</li>
+        <li>算力资源状态管理与存储框架：面向算力网的资源台账与状态同步。</li>
+      </ul>
+
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>© 2026 算礼实验室 · 中国科学院计算技术研究所</span>
+    <span>北京市海淀区科学院南路 6 号</span>
+  </div>
+</footer>
+
+</body>
+</html>
